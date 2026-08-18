@@ -1,4 +1,4 @@
-# code-plugins
+# dev-plugins
 
 A Claude Code plugin marketplace with two plugins:
 
@@ -12,17 +12,17 @@ A Claude Code plugin marketplace with two plugins:
 
 ```bash
 # 1. Register this repo as a marketplace
-/plugin marketplace add <your-username>/code-plugins
+/plugin marketplace add Lucas-Tisera/dev-plugins
 
 # 2. Install whichever plugin(s) you want, globally (available in every project)
-claude plugin install sdd-kit@lucas-plugins --scope user
-claude plugin install code-explainer@lucas-plugins --scope user
+claude plugin install sdd-kit@dev-plugins --scope user
+claude plugin install code-explainer@dev-plugins --scope user
 
 # 3. Verify
 /plugin list
 ```
 
-> The marketplace's internal name is `lucas-plugins` (set in
+> The marketplace's internal name is `dev-plugins` (set in
 > [`.claude-plugin/marketplace.json`](./.claude-plugin/marketplace.json)) — that's the name to use
 > after the `@` when installing, regardless of what this repo is called on GitHub.
 
@@ -59,7 +59,7 @@ risks and smells).
 ## Repo structure
 
 ```
-code-plugins/
+dev-plugins/
 ├── .claude-plugin/
 │   └── marketplace.json       ← catalog: lists both plugins below
 ├── sdd-kit/
