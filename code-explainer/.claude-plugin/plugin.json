@@ -1,0 +1,9 @@
+{
+  "name": "code-explainer",
+  "version": "0.1.0",
+  "description": "Explains a file, function, diff, or unfamiliar chunk of code at a chosen depth: what it does, why it's likely written that way, and what to watch out for.",
+  "author": {
+    "name": "Lucas Tisera",
+    "email": "luc.tisera.02@gmail.com"
+  }
+}

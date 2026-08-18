@@ -1,0 +1,30 @@
+# Project context (example)
+
+This file is read by `/spec` (Phase A for product vision, Phase B for stack boundaries) and by
+`infra-architect` when mapping needs to services. Copy this into your project root as `PROJECT.md`
+and fill it in — it's what makes the plugin project-agnostic instead of hardcoded to one company's
+infra.
+
+## Product vision
+<!-- 2-3 sentences: what this product is, who it's for -->
+
+## Approved stack
+
+List the managed services this project is allowed to use, mapped to the capability they cover.
+`infra-architect` only picks from this list — nothing outside it gets suggested.
+
+| Capability | Approved service |
+|---|---|
+| Key-value storage | e.g. your managed KV service |
+| Async / message queue | e.g. your managed queue service |
+| Event streaming | e.g. your managed streaming service |
+| Object storage | e.g. your managed blob storage |
+
+## Explicitly disallowed
+<!-- Anything the team has decided not to use, and why -->
+
+## Platform style guides
+<!-- Links/paths to your mobile/web style guides, read by mobile-implementer before any task -->
+
+## CI
+<!-- What /build's "local CI pipeline run" step should actually invoke in this repo -->

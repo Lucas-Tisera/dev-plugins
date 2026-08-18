@@ -1,0 +1,18 @@
+{
+  "name": "lucas-plugins",
+  "owner": {
+    "name": "Lucas Tisera"
+  },
+  "plugins": [
+    {
+      "name": "sdd-kit",
+      "source": "./sdd-kit",
+      "description": "Spec-Driven Development kit: spec -> plan -> build workflow with layered execution and blocking quality gates."
+    },
+    {
+      "name": "code-explainer",
+      "source": "./code-explainer",
+      "description": "Explains a file, function, selection, or diff, at a depth and lens (walkthrough, ELI5, or review) that adapts to what you ask for."
+    }
+  ]
+}
